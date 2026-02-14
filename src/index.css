@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-accent: #F97316;
+  --color-mint: #34D399;
+  --color-lavender: #E9D5FF;
+  --color-peach: #FFEDD5;
+  --color-charcoal: #1E293B;
+  --color-navy: #0F172A;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --radius-4xl: 24px;
+  --radius-5xl: 32px;
+  --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.06);
+  --shadow-soft-lg: 0 10px 40px rgba(0, 0, 0, 0.08);
+  --shadow-glow-orange: 0 0 20px rgba(249, 115, 22, 0.4);
+  --shadow-glow-mint: 0 0 20px rgba(52, 211, 153, 0.4);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Light theme gradient */
+body.light {
+  background: linear-gradient(135deg, #E9D5FF 0%, #FCE7F3 30%, #FFEDD5 60%, #FEF3C7 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+/* Dark theme gradient */
+body.dark {
+  background: linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #0F172A 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
